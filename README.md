@@ -2,7 +2,7 @@
 
 Aplicativo Android nativo para gestão agrícola, com funcionamento **offline-first**. Os dados são mantidos localmente no dispositivo por Room/SQLite; o funcionamento principal não depende de internet, conta ou servidor.
 
-![Tela inicial do AgroManager BR](documentation/images/dashboard.png)
+![Ícone do aplicativo AgroManager BR](documentation/images/app-icon.png)
 
 ## Versão 0.9.0
 
