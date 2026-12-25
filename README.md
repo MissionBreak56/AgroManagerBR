@@ -1,1 +1,64 @@
-# AgroManager BR`n`nAplicativo Android nativo para gestão agrícola offline-first. Os dados são mantidos localmente por Room/SQLite; o funcionamento principal não depende de internet, conta ou servidor.`n`n![Tela inicial](documentation/images/dashboard.png)`n`n## Versão 0.9.0`n`n- Interface escura, painel inicial e navegação agrupada.`n- Kotlin, Jetpack Compose, Material 3, Room/SQLite.`n- Android mínimo API 26; compile/target API 37.`n`n## Módulos`n`nPropriedades, talhões, culturas, safras, Campo, Estoque, Máquinas, Financeiro, Relatórios e Backup local.`n`n## Testes`n`n- 8 testes unitários aprovados.`n- 11 testes instrumentados aprovados em Samsung Galaxy A01 (Android 12).`n- Lint Android sem avisos ou erros.`n`nA restauração manual de um backup legado v3 ainda precisa de validação prática adicional.`n`n## Download`n`nConsulte [Releases](../../releases). A versão 0.9.0 utiliza APK de depuração para testes, não assinado para distribuição de produção.`n`n## Compilar`n`nNo Windows com Android SDK:`n`n~~~powershell`ncd android`n.\gradlew.bat testDebugUnitTest assembleDebug`n~~~`n
+# AgroManager BR
+
+Aplicativo Android nativo para gestão agrícola, com funcionamento **offline-first**. Os dados são mantidos localmente no dispositivo por Room/SQLite; o funcionamento principal não depende de internet, conta ou servidor.
+
+![Tela inicial do AgroManager BR](documentation/images/dashboard.png)
+
+## Versão 0.9.0
+
+- Interface em tema escuro, com painel inicial resumido e navegação agrupada.
+- Kotlin, Jetpack Compose e Material 3.
+- Room/SQLite, Coroutines e Flow.
+- Android mínimo: API 26. Compilação e alvo: API 37.
+- Gradle 9.9.4 e Android Gradle Plugin 9.1.1.
+
+## Funcionalidades
+
+| Módulo | Recursos |
+|---|---|
+| Propriedades | Cadastro, edição e exclusão protegida por dependências. |
+| Talhões, culturas e safras | Cadastros, edição, IDs e vínculos preservados. |
+| Campo | Atividades, aplicações de insumos e apontamentos de colheita. |
+| Estoque | Itens, entradas e saídas, saldo calculado, alerta de mínimo e movimentações transacionais para impedir saldo negativo. |
+| Máquinas | Equipamentos, manutenção, abastecimento e histórico de combustível; validação de horímetro/odômetro. |
+| Financeiro | Receitas e despesas por competência, fluxo de caixa realizado e contas pendentes. |
+| Relatórios | Produtividade por safra e indicadores financeiros. |
+| Backup | Exportação e restauração local pelo seletor Android. |
+
+A migração do esquema do banco Room até a versão 4 possui testes automatizados. A restauração manual de um arquivo de backup legado v3 ainda precisa de validação prática adicional.
+
+## Testes e validação
+
+- 8 testes unitários aprovados.
+- 11 testes instrumentados aprovados em Samsung Galaxy A01 (SM-A015M, Android 12).
+- Cobertura de cálculos financeiros e de combustível, regras de estoque, CRUD, integridade relacional, restrições de exclusão e migração Room.
+- Lint Android sem avisos ou erros.
+- APK 0.9.0 instalado e iniciado no dispositivo de teste.
+
+## Baixar
+
+Consulte a seção [Releases](../../releases) para baixar o APK disponível. A publicação inicial 0.9.0 utiliza um APK de depuração destinado a testes; ainda não é um pacote assinado para distribuição de produção.
+
+## Estrutura do projeto
+
+- `android/`: aplicativo Android nativo.
+- `frontend/`: protótipo web complementar.
+- `documentation/`: arquitetura, modelo de dados, módulos, roadmap e imagens do aplicativo.
+- `tests/`: testes e recursos auxiliares.
+
+## Compilar no Windows
+
+Instale o Android SDK e configure o caminho do SDK em `android/local.properties` (arquivo local, não versionado). Em seguida:
+
+```powershell
+cd android
+.\gradlew.bat testDebugUnitTest assembleDebug
+```
+
+Para executar os testes instrumentados, conecte um dispositivo Android com depuração USB habilitada:
+
+```powershell
+.\gradlew.bat connectedDebugAndroidTest
+```
+
+O APK de depuração é gerado em `android/app/build/outputs/apk/debug/app-debug.apk`.
