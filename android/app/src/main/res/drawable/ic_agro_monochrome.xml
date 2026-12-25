@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Silhueta centralizada e dimensionada para o recorte adaptativo. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.82"
+        android:scaleY="0.82">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M18,58L25,46L49,43L64,50L82,53L91,64L89,72L57,72L55,63L50,57L44,57L39,66L20,66Z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M33,43L35,27L58,27L67,49L60,51L53,33L40,33L39,45Z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M36,25L60,25L63,30L34,30Z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M20,71a18,18 0,1 0,36 0a18,18 0,1 0,-36 0M27,71a11,11 0,1 1,22 0a11,11 0,1 1,-22 0"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M65,76a12,12 0,1 0,24 0a12,12 0,1 0,-24 0M70,76a7,7 0,1 1,14 0a7,7 0,1 1,-14 0"/>
+    </group>
+</vector>
