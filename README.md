@@ -39,6 +39,9 @@ A migração do esquema do banco Room até a versão 4 possui testes automatizad
 
 Consulte a seção [Releases](../../releases) para baixar o APK disponível. A publicação inicial 0.9.0 utiliza um APK de depuração destinado a testes; ainda não é um pacote assinado para distribuição de produção.
 
+## Créditos
+
+A referência funcional ao projeto farmOS e as atribuições de tecnologias de terceiros estão documentadas em [Créditos e atribuições](documentation/CREDITS.md). O ícone exibido acima foi renderizado dos arquivos vetoriais originais do AgroManager BR.
 ## Estrutura do projeto
 
 - `android/`: aplicativo Android nativo.
